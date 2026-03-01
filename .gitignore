@@ -1,0 +1,54 @@
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Xcode
+swift/build/
+swift/.build/
+swift/DerivedData/
+swift/*.xcodeproj/xcuserdata/
+swift/*.xcworkspace/xcuserdata/
+
+# Swift Package Manager
+swift/.swiftpm/
+swift/Packages/
+swift/Package.resolved
+
+# Swift build artifacts
+swift/*.o
+swift/*.swiftdeps
+swift/*.d
+
+# Python
+python/__pycache__/
+python/**/__pycache__/
+python/*.pyc
+python/.venv/
+python/dist/
+python/*.egg-info/
+python/.pytest_cache/
+python/.ruff_cache/
+
+# Environment
+.env
+*.env.local
+
+# IDE
+.idea/
+.vscode/
+
+# PID files
+.swift.pid
+.python.pid
+
+# Claude
+.claude/
+
+# Internal
+prompt.md
+docs/
+
+# Logs
+python/.env
+python/agentpilot/*.db
